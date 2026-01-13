@@ -1,0 +1,2209 @@
+Submit form on 2024-10-11 11:46:57:
+Array
+(
+    [vid] => 66388589978
+    [canonical-vid] => 66388589978
+    [merged-vids] => Array
+        (
+        )
+
+    [portal-id] => 5590672
+    [is-contact] => 1
+    [properties] => Array
+        (
+            [date] => Array
+                (
+                    [value] => 1728518400000
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728518400000
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Date
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_last_url] => Array
+                (
+                    [value] => https://share.hsforms.com/12CvfeOEJT6qevbwzd7euyg3btsg
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => https://share.hsforms.com/12CvfeOEJT6qevbwzd7euyg3btsg
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [emergency_contact_phone_number] => Array
+                (
+                    [value] => 4157124558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 4157124558
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Emergency Contact Phone Number
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [num_unique_conversion_events] => Array
+                (
+                    [value] => 1
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_latest_source] => Array
+                (
+                    [value] => DIRECT_TRAFFIC
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => DIRECT_TRAFFIC
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_revenue] => Array
+                (
+                    [value] => 0.0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0.0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_membership_has_accessed_private_content] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => CALCULATED
+                                    [source-id] => CalculatedPropertyComputer
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [createdate] => Array
+                (
+                    [value] => 1728567342012
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567342012
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_calculated_phone_number_country_code] => Array
+                (
+                    [value] => US
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => US
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_registered_member] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => CALCULATED
+                                    [source-id] => CalculatedPropertyComputer
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_guardian_full_name_2] => Array
+                (
+                    [value] => Harris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Harris
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 2 Last Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [recent_conversion_event_name] => Array
+                (
+                    [value] => Information & Waiver
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Information & Waiver
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_object_source_id] => Array
+                (
+                    [value] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [mobilephone] => Array
+                (
+                    [value] => 4157124558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 4157124558
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Mobile phone number
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_num_page_views] => Array
+                (
+                    [value] => 1
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [state] => Array
+                (
+                    [value] => CA
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => CA
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => State/Region
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_guardian_2_phone_number] => Array
+                (
+                    [value] => 5104096775
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 5104096775
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 2 Mobile Number
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_latest_source_timestamp] => Array
+                (
+                    [value] => 1728567095149
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567095149
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_last_name] => Array
+                (
+                    [value] => Harris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Harris
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 1 Last Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_guardian_1_email] => Array
+                (
+                    [value] => ines.harris@hotmail.com
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => ines.harris@hotmail.com
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 1 Email
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_guardian_full_name] => Array
+                (
+                    [value] => Dion
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Dion
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 2 First Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [student_last_name] => Array
+                (
+                    [value] => Harris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Harris
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Student Last Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_timezone] => Array
+                (
+                    [value] => europe_slash_paris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => europe_slash_paris
+                                    [source-type] => CALCULATED
+                                    [source-id] => ContactTimeZoneSyncProcessor
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567345549
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_ip_timezone] => Array
+                (
+                    [value] => europe_slash_paris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => europe_slash_paris
+                                    [source-type] => HEISENBERG
+                                    [source-id] => FORM_SUBMISSION (1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc)
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [first_conversion_date] => Array
+                (
+                    [value] => 1728567341111
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567341111
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_average_page_views] => Array
+                (
+                    [value] => 1
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_all_contact_vids] => Array
+                (
+                    [value] => 66388589978
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 66388589978
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [zipcode] => Array
+                (
+                    [value] => 94501
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 94501
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => ZipCode
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_first_name] => Array
+                (
+                    [value] => Ines
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Ines
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 1 First Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_is_contact] => Array
+                (
+                    [value] => true
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => true
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [phone] => Array
+                (
+                    [value] => 4157121558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 4157121558
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Phone number
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [site__school_] => Array
+                (
+                    [value] => Francophone Oakland
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Francophone Oakland
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Site (School)
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [num_conversion_events] => Array
+                (
+                    [value] => 1
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [dob] => Array
+                (
+                    [value] => 1526342400000
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1526342400000
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => DOB
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_object_id] => Array
+                (
+                    [value] => 66388589978
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 66388589978
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_num_event_completions] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_v2_date_entered_lead] => Array
+                (
+                    [value] => 1728567342012
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567342012
+                                    [source-type] => CALCULATED
+                                    [source-id] => StageCalculatedPropertiesRollup
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_lifecyclestage_lead_date] => Array
+                (
+                    [value] => 1728567342012
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567342012
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [first_conversion_event_name] => Array
+                (
+                    [value] => Information & Waiver
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Information & Waiver
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_latest_source_data_1] => Array
+                (
+                    [value] => share.hsforms.com/12cvfeoejt6qevbwzd7euyg3btsg
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => share.hsforms.com/12cvfeoejt6qevbwzd7euyg3btsg
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_is_unworked] => Array
+                (
+                    [value] => true
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => true
+                                    [source-type] => CALCULATED
+                                    [source-id] => CalculatedPropertyComputer
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [gender] => Array
+                (
+                    [value] => Female
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Female
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Gender
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [ip_state] => Array
+                (
+                    [value] => ile-de-france
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => ile-de-france
+                                    [source-type] => HEISENBERG
+                                    [source-id] => FORM_SUBMISSION (1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc)
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [city] => Array
+                (
+                    [value] => Alameda
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Alameda
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => City
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [ip_country] => Array
+                (
+                    [value] => france
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => france
+                                    [source-type] => HEISENBERG
+                                    [source-id] => FORM_SUBMISSION (1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc)
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_pipeline] => Array
+                (
+                    [value] => contacts-lifecycle-pipeline
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => contacts-lifecycle-pipeline
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_social_num_broadcast_clicks] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_object_source_detail_1] => Array
+                (
+                    [value] => Information & Waiver
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Information & Waiver
+                                    [source-type] => INTERNAL_PROCESSING
+                                    [source-id] => RecordSourceDetailsWriterWorker
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342737
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_guardian_2_email] => Array
+                (
+                    [value] => n0d30@yahoo.com
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => n0d30@yahoo.com
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 2 Email
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_last_timestamp] => Array
+                (
+                    [value] => 1728567095155
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567095155
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [student_first_name] => Array
+                (
+                    [value] => Aaliyah
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Aaliyah
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Student First Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_associated_target_accounts] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => CALCULATED
+                                    [source-id] => RollupProperties
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567343388
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_num_visits] => Array
+                (
+                    [value] => 1
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [ip_state_code] => Array
+                (
+                    [value] => idf
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => idf
+                                    [source-type] => HEISENBERG
+                                    [source-id] => FORM_SUBMISSION (1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc)
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_object_source_label] => Array
+                (
+                    [value] => FORM
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => FORM
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [emergency_contact_first_name] => Array
+                (
+                    [value] => Ines
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Ines
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Emergency Contact First Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_sequences_actively_enrolled_count] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => CALCULATED
+                                    [source-id] => RollupProperties
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567343385
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_social_linkedin_clicks] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_marketable_until_renewal] => Array
+                (
+                    [value] => false
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => false
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_last_visit_timestamp] => Array
+                (
+                    [value] => 1728567095149
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567095149
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_source] => Array
+                (
+                    [value] => DIRECT_TRAFFIC
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => DIRECT_TRAFFIC
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [how_did_you_learn_about_hanabi_judo_] => Array
+                (
+                    [value] => School
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => School
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => How did you learn about Hanabi Judo?
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_searchable_calculated_phone_number] => Array
+                (
+                    [value] => 4157121558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 4157121558
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_searchable_calculated_mobile_number] => Array
+                (
+                    [value] => 4157124558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 4157124558
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_prospecting_agent_actively_enrolled_count] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => CALCULATED
+                                    [source-id] => RollupProperties
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567343385
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_email_domain] => Array
+                (
+                    [value] => gmail.com
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => gmail.com
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_currently_enrolled_in_prospecting_agent] => Array
+                (
+                    [value] => false
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => false
+                                    [source-type] => CALCULATED
+                                    [source-id] => CalculatedPropertyComputer
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [relationship] => Array
+                (
+                    [value] => Mother
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Mother
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Relationship 1
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_calculated_phone_number] => Array
+                (
+                    [value] => +14157121558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => +14157121558
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [email] => Array
+                (
+                    [value] => aaliyahharris1505@gmail.com
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => aaliyahharris1505@gmail.com
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_first_url] => Array
+                (
+                    [value] => https://share.hsforms.com/12CvfeOEJT6qevbwzd7euyg3btsg
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => https://share.hsforms.com/12CvfeOEJT6qevbwzd7euyg3btsg
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [emergency_contact_last_name] => Array
+                (
+                    [value] => Harris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Harris
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Emergency Contact Last Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [ip_country_code] => Array
+                (
+                    [value] => fr
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => fr
+                                    [source-type] => HEISENBERG
+                                    [source-id] => FORM_SUBMISSION (1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc)
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [address] => Array
+                (
+                    [value] => 2101 Shoreline Drive
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 2101 Shoreline Drive
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Street address
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_first_visit_timestamp] => Array
+                (
+                    [value] => 1728567095155
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567095155
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [lastmodifieddate] => Array
+                (
+                    [value] => 1728567356171
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567356171
+                                    [source-type] => API
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                            [1] => Array
+                                (
+                                    [value] => 1728567346116
+                                    [source-type] => API
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567346116
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                            [2] => Array
+                                (
+                                    [value] => 1728567345549
+                                    [source-type] => CALCULATED
+                                    [source-id] => ContactTimeZoneSyncProcessor
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567345549
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                            [3] => Array
+                                (
+                                    [value] => 1728567343422
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567343422
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                            [4] => Array
+                                (
+                                    [value] => 1728567342875
+                                    [source-type] => API
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342875
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                            [5] => Array
+                                (
+                                    [value] => 1728567342737
+                                    [source-type] => INTERNAL_PROCESSING
+                                    [source-id] => RecordSourceDetailsWriterWorker
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342737
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                            [6] => Array
+                                (
+                                    [value] => 1728567342012
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_first_timestamp] => Array
+                (
+                    [value] => 1728567095149
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567095149
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_social_google_plus_clicks] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_calculated_form_submissions] => Array
+                (
+                    [value] => d82bdf78-e109-4faa-9ebd-bc3377b7aeca::1728567341111
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => d82bdf78-e109-4faa-9ebd-bc3377b7aeca::1728567341111
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [signature_printed_name] => Array
+                (
+                    [value] => Ines Hanane Harris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Ines Hanane Harris
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Signature Printed Name
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [emergency_contact_email] => Array
+                (
+                    [value] => ines.harris@hotmail.com
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => ines.harris@hotmail.com
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Emergency Contact Email
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_calculated_mobile_number] => Array
+                (
+                    [value] => +14157124558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => +14157124558
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [signature_date] => Array
+                (
+                    [value] => 1728518400000
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728518400000
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Signature Date
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [relationship_2] => Array
+                (
+                    [value] => Father
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Father
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Relationship 2
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_social_facebook_clicks] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [ip_city] => Array
+                (
+                    [value] => paris
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => paris
+                                    [source-type] => HEISENBERG
+                                    [source-id] => FORM_SUBMISSION (1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc)
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [recent_conversion_date] => Array
+                (
+                    [value] => 1728567341111
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 1728567341111
+                                    [source-type] => CALCULATED
+                                    [source-id] => 
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_object_source] => Array
+                (
+                    [value] => FORM
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => FORM
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_social_twitter_clicks] => Array
+                (
+                    [value] => 0
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 0
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [parent_1_phone_number] => Array
+                (
+                    [value] => 4157124558
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => 4157124558
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Parent 1 Mobile Number
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [hs_analytics_source_data_1] => Array
+                (
+                    [value] => share.hsforms.com/12cvfeoejt6qevbwzd7euyg3btsg
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => share.hsforms.com/12cvfeoejt6qevbwzd7euyg3btsg
+                                    [source-type] => ANALYTICS
+                                    [source-id] => WebAnalyticsPropertyCalculation
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567356171
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [lifecyclestage] => Array
+                (
+                    [value] => lead
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => lead
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => 
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567342012
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+            [initials__signature_] => Array
+                (
+                    [value] => IH
+                    [versions] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => IH
+                                    [source-type] => FORM
+                                    [source-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                                    [source-label] => Initials (Signature)
+                                    [updated-by-user-id] => 
+                                    [timestamp] => 1728567341111
+                                    [selected] => 
+                                    [data-sensitivity] => 
+                                    [is-encrypted] => 
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [form-submissions] => Array
+        (
+            [0] => Array
+                (
+                    [conversion-id] => 1f9aeffb-2ca7-4f03-a2ae-aefb1f7980dc
+                    [timestamp] => 1728567341111
+                    [form-id] => d82bdf78-e109-4faa-9ebd-bc3377b7aeca
+                    [portal-id] => 5590672
+                    [page-url] => https://share.hsforms.com/12CvfeOEJT6qevbwzd7euyg3btsg
+                    [canonical-url] => https://share.hsforms.com/12CvfeOEJT6qevbwzd7euyg3btsg
+                    [page-title] => Form
+                    [title] => Information & Waiver
+                    [form-type] => HUBSPOT
+                    [meta-data] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+    [list-memberships] => Array
+        (
+            [0] => Array
+                (
+                    [static-list-id] => 232
+                    [internal-list-id] => 2147483643
+                    [timestamp] => 1728567361642
+                    [vid] => 66388589978
+                    [is-member] => 1
+                )
+
+        )
+
+    [identity-profiles] => Array
+        (
+            [0] => Array
+                (
+                    [vid] => 66388589978
+                    [saved-at-timestamp] => 1728567341926
+                    [deleted-changed-timestamp] => 0
+                    [identities] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [type] => EMAIL
+                                    [value] => aaliyahharris1505@gmail.com
+                                    [timestamp] => 1728567341111
+                                    [is-primary] => 1
+                                )
+
+                            [1] => Array
+                                (
+                                    [type] => LEAD_GUID
+                                    [value] => fceffe22-8714-4fef-8cd4-5d9142fb5317
+                                    [timestamp] => 1728567341912
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [merge-audits] => Array
+        (
+        )
+
+)
+

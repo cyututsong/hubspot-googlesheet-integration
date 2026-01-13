@@ -1,0 +1,22 @@
+Extracted Details for aaliyahharris1505@gmail.com: Array
+(
+    [date_form_submitted] => 2024-10-10
+    [student_first_name] => Aaliyah
+    [student_last_name] => Harris
+    [gender] => Female
+    [email] => aaliyahharris1505@gmail.com
+    [phone] => 4157121558
+    [dob] => 05/15/2018
+    [mobilephone] => 4157124558
+    [address] => 2101 Shoreline Drive
+    [city] => Alameda
+    [state] => CA
+    [zipcode] => 94501
+    [site__school_] => Francophone Oakland
+    [parent_first_name] => Ines
+    [parent_last_name] => Harris
+    [parent_guardian_1_email] => ines.harris@hotmail.com
+    [parent_1_phone_number] => 4157124558
+    [signature_printed_name] => Ines Hanane Harris
+)
+

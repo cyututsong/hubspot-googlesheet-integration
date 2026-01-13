@@ -1,0 +1,1924 @@
+Google Sheet Data on 2024-10-11 12:15:15:
+Array
+(
+    [0] => Array
+        (
+            [0] => Vessere
+            [1] => Sao
+            [2] => Gery Vessere
+            [3] => gery@vessere.com
+            [4] => 4153053988
+            [5] => 10/04/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 6450 Oakwood dr
+            [10] => 
+            [11] => Oakland
+            [12] => Ca
+            [13] => 94611
+            [14] => Francophone Oakland
+        )
+
+    [1] => Array
+        (
+            [0] => Alexander Sudarsky
+            [1] => Daphne
+            [2] => Noah Sudarsky
+            [3] => noahsudarsky@gmail.com
+            [4] => 5108416166
+            [5] => 10/16/2016
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2701 Shasta Rd, Berkeley, 8/21/24 94708
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Cragmont
+        )
+
+    [2] => Array
+        (
+            [0] => Howard
+            [1] => Lincoln
+            [2] => Melissa Howard
+            [3] => maraw645@gmail.com
+            [4] => 4157286990
+            [5] => 12/13/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1421 Hampel Street, Oakland, 10/8/24 94602
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Escuela Bilingue International Berkeley
+        )
+
+    [3] => Array
+        (
+            [0] => Wade
+            [1] => Taj
+            [2] => Tatiana Wade
+            [3] => tnewmanwade@yahoo.com
+            [4] => 5106818427
+            [5] => 01/02/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1566 80th Ave., Oakland, 9/20/24 94621
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => OAK Oakland
+        )
+
+    [4] => Array
+        (
+            [0] => Osborn
+            [1] => Iris
+            [2] => Catie Osborn
+            [3] => catiegosborn@gmail.com
+            [4] => 7732304061
+            [5] => 10/20/2017
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 17 pacific ave, Piedmont, 09/05/2024 94611
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Piedmont
+        )
+
+    [5] => Array
+        (
+            [0] => Audet
+            [1] => Eleanora
+            [2] => Fujia Chen
+            [3] => cfj1116@gmail.com
+            [4] => 5106409824
+            [5] => 09/13/2017
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 6727 Willow Street
+            [10] => 
+            [11] => El cerrito
+            [12] => 
+            [13] => 94530
+            [14] => Albany Dojo
+        )
+
+    [6] => Array
+        (
+            [0] => Winokur
+            [1] => Theodore
+            [2] => Daniel Winokur
+            [3] => dwinokur@gmail.com
+            [4] => 4154650614
+            [5] => 06/16/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1225 Contra Costa Drive
+            [10] => 
+            [11] => El Cerrito
+            [12] => 
+            [13] => 94530
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [7] => Array
+        (
+            [0] => DeFreitas
+            [1] => AJ
+            [2] => Scott Adams
+            [3] => adamsfamily1411@gmail.com
+            [4] => (203) 241-3475
+            [5] => 07/01/2016
+            [6] => 
+            [7] => 
+            [8] => 
+            [9] => 1411 6th Street
+            [10] => 
+            [11] => Alameda
+            [12] => 
+            [13] => 94501
+            [14] => Alameda
+        )
+
+    [8] => Array
+        (
+            [0] => Calvin
+            [1] => Vacca
+            [2] => Erin Vacca
+            [3] => erinvacca@proton.me
+            [4] => 3106250530
+            [5] => 09/07/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 770 Creston Road
+            [10] => 
+            [11] => Berkeley
+            [12] => 
+            [13] => 94708
+            [14] => Albany Dojo
+        )
+
+    [9] => Array
+        (
+            [0] => Leighton
+            [1] => Alexander
+            [2] => Emily’s Leighton
+            [3] => emilyleighton82@gmail.com
+            [4] => 5102255224
+            [5] => 10/28/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2592 Duke Ave, Richmond, 8/16/24 94806
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [10] => Array
+        (
+            [0] => Pon
+            [1] => Esme
+            [2] => Julia Pon
+            [3] => julia.a.pon@gmail.com
+            [4] => 5106042554
+            [5] => 10/21/2017
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 1532 Richmond St, El Cerrito, 8/20/24 94530
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [11] => Array
+        (
+            [0] => Kelly
+            [1] => Fern
+            [2] => Cassidy Kelly
+            [3] => _@cassidykelly.com
+            [4] => 4153186947
+            [5] => 05/07/2017
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 670 Spruce St., Berkeley, 8/21/24 94707
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Cragmont
+        )
+
+    [12] => Array
+        (
+            [0] => Hagood
+            [1] => Fate
+            [2] => Nicole Nash
+            [3] => nicoleenash9@gmail.com
+            [4] => 15102903408
+            [5] => 06/11/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 733 spruce st, Berkeley, 8/21/24 94707
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Cragmont
+        )
+
+    [13] => Array
+        (
+            [0] => Owyang
+            [1] => Mike
+            [2] => Mike Owyang
+            [3] => mikejowyang@gmail.com
+            [4] => 4159395897
+            [5] => 03/30/1994
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 989 yuba st
+            [10] => 
+            [11] => Richmond
+            [12] => 
+            [13] => 94805
+            [14] => Albany Dojo
+        )
+
+    [14] => Array
+        (
+            [0] => Friese
+            [1] => Cortlan
+            [2] => Taressa Fraze
+            [3] => taressa.fraze@gmail.com
+            [4] => 18315211814
+            [5] => 08/04/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 10 Terrace Walk, Berkeley, 8/27/24 94707
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => JCC
+        )
+
+    [15] => Array
+        (
+            [0] => Cannon
+            [1] => Cedar
+            [2] => Chelsea DeWitt
+            [3] => chelsea.dewitt@gmail.com
+            [4] => 954-599-1081
+            [5] => 04/13/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2805 Martin Luther King Junior Way, BERKELEY, 8/28/24 94703
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => JCC
+        )
+
+    [16] => Array
+        (
+            [0] => michel
+            [1] => michael
+            [2] => deceased none
+            [3] => michaelmichel2@aol.com
+            [4] => 8318183166
+            [5] => 06/23/1970
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 20 ascot pl, moraga, 8/28/24 94556
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [17] => Array
+        (
+            [0] => Valko
+            [1] => Meyer
+            [2] => Kristine Marigomen
+            [3] => kristine.marigomen@gmail.com
+            [4] => 1734-834-4248
+            [5] => 11/23/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1817 Carleton Street, Berkeley, 8/29/24 94703
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => JCC
+        )
+
+    [18] => Array
+        (
+            [0] => Fung
+            [1] => Ethan
+            [2] => Annie Chang
+            [3] => anniejychang@gmail.com
+            [4] => 7073385826
+            [5] => 10/29/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 634 Stannage Ave, Apt B, Albany, 8/30/24 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [19] => Array
+        (
+            [0] => Liao
+            [1] => Raymi
+            [2] => Carolyn Tu
+            [3] => carolyntu1990@gmail.com
+            [4] => 4085060821
+            [5] => 06/08/2021
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1110 Portland Ave, Albany, 8/31/24 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [20] => Array
+        (
+            [0] => Quirk
+            [1] => Damian
+            [2] => Ana Quirk
+            [3] => anahuith@gmail.com
+            [4] => 5106406326
+            [5] => 01/29/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 503 Stannage Ave
+            [10] => 
+            [11] => Albany
+            [12] => 
+            [13] => 94706
+            [14] => Albany Dojo
+        )
+
+    [21] => Array
+        (
+            [0] => Sodha
+            [1] => Rowab
+            [2] => Raj Sodha
+            [3] => rajsodha@gmail.com
+            [4] => 9177537302
+            [5] => 03/08/2024
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 50 Maxwelton Rd, Piedmont, 09/05/2024 94618
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Piedmont
+        )
+
+    [22] => Array
+        (
+            [0] => Zhou
+            [1] => Youtan
+            [2] => Danqing Li
+            [3] => danqing.arch@gmail.com
+            [4] => (213) 509-2106
+            [5] => 04/22/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 21 York Dr, Piedmont, 09/05/2024 94611
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Piedmont
+        )
+
+    [23] => Array
+        (
+            [0] => Case-Horner
+            [1] => Aiden
+            [2] => Lisa Case
+            [3] => satunsoul84@yahoo.com
+            [4] => 9258264967
+            [5] => 03/24/2021
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 824 1st Ave, Crockett, 09/07/2024 94525
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [24] => Array
+        (
+            [0] => Frishman
+            [1] => Miles
+            [2] => Laura Imai
+            [3] => lauraimai@gmail.com
+            [4] => 9257885884
+            [5] => 05/18/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1071 N Rancho Rd, El Sobrante, 09/07/2024 94803
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [25] => Array
+        (
+            [0] => Gamba
+            [1] => Ellis
+            [2] => Kevin Gamba
+            [3] => kmgamba@gmail.com
+            [4] => 5306011137
+            [5] => 10/19/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 983, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [26] => Array
+        (
+            [0] => Fretwell
+            [1] => Graham
+            [2] => Luke Fretwell
+            [3] => lucastower@gmail.com
+            [4] => 7073736600
+            [5] => 02/05/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1017 Key Route Blvd., Albamy, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [27] => Array
+        (
+            [0] => Figueroa
+            [1] => Rosa
+            [2] => Israel Figueroa
+            [3] => iafigueroa@gmail.com
+            [4] => 5102828739
+            [5] => 09/29/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 737 Cornell Ave, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [28] => Array
+        (
+            [0] => Villanova
+            [1] => Eva
+            [2] => ANNA KOURKOULAKOS
+            [3] => akourkoulakos@gmail.com
+            [4] => 6504171561
+            [5] => 12/17/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 625 Stannage Ave, ALBANY, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [29] => Array
+        (
+            [0] => Sung
+            [1] => Kai
+            [2] => Kenzo Sung
+            [3] => ksung510@yahoo.com
+            [4] => 5107302740
+            [5] => 10/18/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => Santa Fe Ave, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [30] => Array
+        (
+            [0] => Toby-Dietrich
+            [1] => Quinn
+            [2] => Elisabeth Dietrich
+            [3] => elisabeth.dietrich@gmail.com
+            [4] => 4109808894
+            [5] => 01/06/2020
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 1127 Garfield Avenue, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [31] => Array
+        (
+            [0] => Mahonga
+            [1] => Ash
+            [2] => Nisha Mahonga
+            [3] => nechadha@gmail.com
+            [4] => 5105433914
+            [5] => 02/08/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1241 Gardield ace, Albany, 09/07/2020 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [32] => Array
+        (
+            [0] => Zhang-Tzeng
+            [1] => Kaia
+            [2] => Johnny Tzeng
+            [3] => jtzeng730@yahoo.com
+            [4] => 4156010912
+            [5] => 10/29/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 827 Solano Ave, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [33] => Array
+        (
+            [0] => Shaw
+            [1] => Ellie
+            [2] => Alan Shaw
+            [3] => alan.shaw.0743@gmail.com
+            [4] => 5105026385
+            [5] => 04/12/2020
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 829 Polk St, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Alameda
+        )
+
+    [34] => Array
+        (
+            [0] => Avello
+            [1] => Danny
+            [2] => Amy Hagelin
+            [3] => ahagelin@gmail.com
+            [4] => 9256834244
+            [5] => 09/19/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 522 Carmel Ave, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [35] => Array
+        (
+            [0] => Bithar
+            [1] => Nihira
+            [2] => Namrata Dubey
+            [3] => namrata.dubey@gmail.com
+            [4] => 9162816471
+            [5] => 04/21/2024
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 926 Cornell Avenue, ALBANY, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [36] => Array
+        (
+            [0] => Dufour
+            [1] => matisse
+            [2] => Sean Dufour
+            [3] => seandu4@gmail.com
+            [4] => 5103748579
+            [5] => 11/04/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 608 Adams street, Albany, 09/07/2024 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [37] => Array
+        (
+            [0] => Li Watts
+            [1] => Sebastian
+            [2] => Lyz Watts
+            [3] => liwatts822@gmail.com
+            [4] => 4154700265
+            [5] => 12/18/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 	833 Curtis St
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94706
+            [14] => Albany Dojo
+        )
+
+    [38] => Array
+        (
+            [0] => Postel
+            [1] => Shohei
+            [2] => Yoko Prentice
+            [3] => yokoprentice@gmail.com
+            [4] => 510-417-0911
+            [5] => 10/15/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 711 Grizzly Peak Blvd, Berkeley, 09/11/2024 94708
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Cragmont
+        )
+
+    [39] => Array
+        (
+            [0] => Griffin
+            [1] => Phoenix
+            [2] => Jessica Drury
+            [3] => pisces70@hotmail.com
+            [4] => 15102078422
+            [5] => 11/10/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 963 Shattuck Avenue, Berkeley, 09/11/2024 94707
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Cragmont
+        )
+
+    [40] => Array
+        (
+            [0] => Roman
+            [1] => Greyson
+            [2] => Taegan King
+            [3] => taegan@ninadesigns.com
+            [4] => 5102838813
+            [5] => 06/09/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2410 Ninth Street, Berkeley, 10/2/24 94710
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [41] => Array
+        (
+            [0] => Murphy
+            [1] => Jaden
+            [2] => Som Saengsourith
+            [3] => somnang322@gmail.com
+            [4] => 5106726108
+            [5] => 05/09/2009
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 3019 Rollingwood Dr, San Pablo, 09/11/2024 94806
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [42] => Array
+        (
+            [0] => Mcquaid-Co
+            [1] => Kian
+            [2] => Megan mcQuaid
+            [3] => mbmcquaid@yahoo.com
+            [4] => 6502834600
+            [5] => 09/04/2009
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1311 Neilson st
+            [10] => 
+            [11] => Berkeley
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [43] => Array
+        (
+            [0] => Sadeghipour
+            [1] => Louis
+            [2] => Ehsan Sadeghipour
+            [3] => solene.delecourt@gmail.com
+            [4] => (412) 251-3390
+            [5] => 02/21/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 	1808 Cambridge Drive
+            [10] => 
+            [11] => Alameda
+            [12] => 
+            [13] => 94501
+            [14] => Alameda
+        )
+
+    [44] => Array
+        (
+            [0] => Mendiola
+            [1] => Tadeo
+            [2] => Maria Bueno
+            [3] => brittneymendiola31@yahoo.com
+            [4] => 5103947790
+            [5] => 10/13/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 10065 empire rd
+            [10] => 
+            [11] => Oakland
+            [12] => 
+            [13] => 94603
+            [14] => OAK Oakland
+        )
+
+    [45] => Array
+        (
+            [0] => Adams Jr
+            [1] => John
+            [2] => Sabrina McLemore
+            [3] => sabrinamclemore23@gmail.com
+            [4] => 5107308075
+            [5] => 12/18/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2611 76th Ave
+            [10] => 
+            [11] => 	Oakland
+            [12] => 
+            [13] => 94605
+            [14] => Madison Park Academy Oakland
+        )
+
+    [46] => Array
+        (
+            [0] => Schlomoff
+            [1] => Mia
+            [2] => Katherine Sarasas
+            [3] => katsarasas@gmail.com
+            [4] => 6265120093
+            [5] => 12/24/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2853 Stanton St, Berkeley, 9/18/24 94702
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Francophone Oakland
+        )
+
+    [47] => Array
+        (
+            [0] => McCathie
+            [1] => Otto
+            [2] => Victoria Baigrie
+            [3] => victoria.baigrie@gmail.com
+            [4] => 4157941913
+            [5] => 06/17/1982
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2906 EASTMAN AVE, OAKLAND, 9/19/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [48] => Array
+        (
+            [0] => Kuwahara
+            [1] => Koji
+            [2] => SASHA FRIEDLANDER
+            [3] => sashafriedlander@gmail.com
+            [4] => 18312348988
+            [5] => 09/01/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 5961 Arlington Blvd
+            [10] => 
+            [11] => Richmond
+            [12] => 
+            [13] => 94805
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [49] => Array
+        (
+            [0] => Ging
+            [1] => Isaac
+            [2] => Allen Ging
+            [3] => missnyet@gmail.com
+            [4] => 5102907790
+            [5] => 12/13/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 554 kearney st
+            [10] => 
+            [11] => El cerrito
+            [12] => 
+            [13] => 94530
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [50] => Array
+        (
+            [0] => Hodnett
+            [1] => Bryson
+            [2] => Ron Hodnett
+            [3] => ronhod@yahoo.com
+            [4] => 5105433113
+            [5] => 12/27/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1005 Ridgeview Dr
+            [10] => 
+            [11] => 	Richmond
+            [12] => 
+            [13] => 94803
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [51] => Array
+        (
+            [0] => Brown
+            [1] => Arthur
+            [2] => Catherine Brown
+            [3] => catherine.kimel@gmail.com
+            [4] => 3363929294
+            [5] => 07/29/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 	1837 cedar st.
+            [10] => 
+            [11] => 	Berkeley
+            [12] => 
+            [13] => 94703
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [52] => Array
+        (
+            [0] => Chowdhury
+            [1] => Ronan
+            [2] => Rajib Chowdhury
+            [3] => chowdhuryraj@hotmail.com
+            [4] => 4152696156
+            [5] => 10/30/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 747 Peralta ave
+            [10] => 
+            [11] => 	Berkeley
+            [12] => 
+            [13] => 94707
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [53] => Array
+        (
+            [0] => parker
+            [1] => Corianna
+            [2] => Elizabeth Eteaki
+            [3] => betha8400@icloud.com
+            [4] => 5105644770
+            [5] => 07/08/2016
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2037 84th ave, Oakland, 9/20/24 94621
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => OAK Oakland
+        )
+
+    [54] => Array
+        (
+            [0] => Jacques
+            [1] => Sierra
+            [2] => SIMONE JACQUES
+            [3] => simone.jacques@gmail.com
+            [4] => 15103753507
+            [5] => 10/30/2016
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2526 Castello St, Oakland, 9/21/24 94602
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => OAK Oakland
+        )
+
+    [55] => Array
+        (
+            [0] => Ouye
+            [1] => Owen
+            [2] => Jennifer Doan
+            [3] => jennifer.doan@gmail.com
+            [4] => 4082063260
+            [5] => 04/04/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 	1156 Amador Ave
+            [10] => 
+            [11] => 	Berkeley
+            [12] => 
+            [13] => 9477
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [56] => Array
+        (
+            [0] => Quidachay
+            [1] => Donald
+            [2] => Donald Quidachay
+            [3] => donquidachay@gmail.com
+            [4] => 5108305435
+            [5] => 04/06/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 9221 Empire rd
+            [10] => 
+            [11] => 	Oakland
+            [12] => 
+            [13] => 94603
+            [14] => OAK Oakland
+        )
+
+    [57] => Array
+        (
+            [0] => Erami
+            [1] => Aiden
+            [2] => Alma Erami
+            [3] => aerami91@gmail.com
+            [4] => 4135001356
+            [5] => 04/10/2021
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 721 Kains Ave, Albany, 9/23/24 94706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [58] => Array
+        (
+            [0] => Nieto Alvarez
+            [1] => Julio
+            [2] => Yadira Alvarez
+            [3] => yadira.alvarez.1994@hotmail.com
+            [4] => 5104679577
+            [5] => 01/22/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 974 106th ave, Oakland, 9/23/24 94603
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Madison Park Academy Oakland
+        )
+
+    [59] => Array
+        (
+            [0] => Yagi
+            [1] => Eizo
+            [2] => Margaret Yagi
+            [3] => msaund1949@gmail.com
+            [4] => 5102193668
+            [5] => 05/04/2012
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 3121 Jordan Rd, Oakland, 9/23/24 94602
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [60] => Array
+        (
+            [0] => Turner
+            [1] => Dylan
+            [2] => Ryan Knorr
+            [3] => ryan_knorr@yahoo.com
+            [4] => 5105018071
+            [5] => 06/02/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 4306 Fair Ave, Oakland, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [61] => Array
+        (
+            [0] => Powers
+            [1] => Julian
+            [2] => Eddie Powers
+            [3] => powers.ed@gmail.com
+            [4] => 5104106436
+            [5] => 05/13/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 5306 Camden St, Oakland, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [62] => Array
+        (
+            [0] => Yeh
+            [1] => Linden
+            [2] => Wilmot Yeh
+            [3] => linden@wilmotyeh.com
+            [4] => 4085053211
+            [5] => 06/22/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 13031 Brookpark Rd, Oakland, 9/24/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [63] => Array
+        (
+            [0] => Bidder
+            [1] => Emrys
+            [2] => Taren Heintz
+            [3] => tarenheintz@gmail.com
+            [4] => 5109262744
+            [5] => 10/17/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 4266 detroit ave, Oakalnd, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [64] => Array
+        (
+            [0] => Good Jackson
+            [1] => Morgan
+            [2] => Tyree Jackson
+            [3] => tyreeajackson@gmail.com
+            [4] => 5109100672
+            [5] => 12/21/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 4405 Carson ST, OAKLAND, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [65] => Array
+        (
+            [0] => Rubin Shen
+            [1] => Ariel
+            [2] => Joy Shen
+            [3] => joyandleah@gmail.com
+            [4] => +15105937054
+            [5] => 07/18/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2608 64th Ave., Oakland, 9/23/24 94605
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [66] => Array
+        (
+            [0] => Augustus
+            [1] => Opeyemi
+            [2] => Laura Augustus
+            [3] => laura.augustus12@gmail.com
+            [4] => 3104631018
+            [5] => 11/12/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 6180 Old Quarry loop, Oakland, 9/23/24 94605
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [67] => Array
+        (
+            [0] => Sonmez
+            [1] => Leonid
+            [2] => Ozan Sonmez
+            [3] => osonmez@ucdavis.edu
+            [4] => 7739572995
+            [5] => 04/11/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 3961 Vale Ave, Oakland, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [68] => Array
+        (
+            [0] => Scuderi
+            [1] => Theo
+            [2] => Anthony Scuderi
+            [3] => ascuderimusic@gmail.com
+            [4] => 7184900845
+            [5] => 09/20/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 4546 Virginia Ave, Oakland, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [69] => Array
+        (
+            [0] => Monahan
+            [1] => Kellen
+            [2] => Haley Monahan
+            [3] => haleyt0923@gmail.com
+            [4] => 5302491122
+            [5] => 03/22/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 3524 Victor Ave, Oakland, 9/23/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [70] => Array
+        (
+            [0] => Jesudason
+            [1] => Gus
+            [2] => Lauren Jesudason
+            [3] => lauren.jesudason@gmail.com
+            [4] => 4123032848
+            [5] => 08/28/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 4132 Culver Street, Oakland, 9/29/24 94619
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [71] => Array
+        (
+            [0] => Ralls jr.
+            [1] => Joevonne
+            [2] => Marshae Jackson
+            [3] => marshae.jackson@gmail.com
+            [4] => 2022709564
+            [5] => 07/21/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 9420 coral rd, Oakland, 9/23/24 94303
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [72] => Array
+        (
+            [0] => McClelland
+            [1] => Sacha
+            [2] => Cary McClelland
+            [3] => mcbozmanfamily@gmail.com
+            [4] => 13106309599
+            [5] => 01/16/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 640 Santa Barbara Road, Berkeley, 9/23/24 94707
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [73] => Array
+        (
+            [0] => Plascencia
+            [1] => Jacqueline
+            [2] => Mirna Ortiz
+            [3] => mmirnaortiz@gmail.com
+            [4] => 5108753886
+            [5] => 11/23/2017
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 946 83rd ave apt C, Oakland, 9/24/24 94621
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Madison Park Academy Oakland
+        )
+
+    [74] => Array
+        (
+            [0] => Vazquez Machuca
+            [1] => Elizabeth
+            [2] => Brenda Machuca
+            [3] => brendamachucamendez98@gmail.com
+            [4] => 5104096853
+            [5] => 04/02/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 10538 Acalanes Dr, Oakland, 04/02/2018 94603
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Madison Park Academy Oakland
+        )
+
+    [75] => Array
+        (
+            [0] => Larios
+            [1] => Antonio
+            [2] => Micaela Larios
+            [3] => mikaalarios18@gmail.com
+            [4] => 5107986362
+            [5] => 10/07/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 346 105th Ave Apt 6, oakland, 9/24/24 94603
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Madison Park Academy Oakland
+        )
+
+    [76] => Array
+        (
+            [0] => Salguero Vielman
+            [1] => Aylin
+            [2] => Ana Vielman
+            [3] => anavielman273@gmail.com
+            [4] => 5105646319
+            [5] => 01/31/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 459 Almanza Dr. Oakland, Ca 94603, Oakland, 9/24/24 94603
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Madison Park Academy Oakland
+        )
+
+    [77] => Array
+        (
+            [0] => Reynoso
+            [1] => Juliessa
+            [2] => Genaro Reynoso
+            [3] => reynoso.genaro@live.com
+            [4] => 5104954097
+            [5] => 09/26/2017
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 10619 Russet St, Oakland, 9/24/24 94603
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Madison Park Academy Oakland
+        )
+
+    [78] => Array
+        (
+            [0] => Pullen
+            [1] => Samuel
+            [2] => Laura Pullen
+            [3] => lauramarguerite@gmail.com
+            [4] => 4157945569
+            [5] => 03/09/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 649 San Gabriel Ave
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94706
+            [14] => Albany Dojo
+        )
+
+    [79] => Array
+        (
+            [0] => Lu
+            [1] => Chi
+            [2] => Pei Lu
+            [3] => chulinguy@gmail.com
+            [4] => 5107178595
+            [5] => 12/12/1985
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1318 Stannage Ave, Berkeley, 9/24/24 94702
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [80] => Array
+        (
+            [0] => Tomlinson
+            [1] => Annabel
+            [2] => Lucy Tomlinson
+            [3] => lucy.little.tomlinson@gmail.com
+            [4] => 630-921-4577
+            [5] => 08/06/2016
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2206 Clinton Ave.
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94501
+            [14] => LOVE
+        )
+
+    [81] => Array
+        (
+            [0] => Vital
+            [1] => Leonardo
+            [2] => Marco Salathe
+            [3] => marco.salathe@gmail.com
+            [4] => 5108595073
+            [5] => 09/02/2020
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1238 Stannage Ave
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94076
+            [14] => Albany Dojo
+        )
+
+    [82] => Array
+        (
+            [0] => Wood
+            [1] => Mira
+            [2] => Lana Wood
+            [3] => lanamt@gmail.com
+            [4] => 19179309773
+            [5] => 02/02/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2843 Georgia St, Oakland, 9/29/24 94602
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [83] => Array
+        (
+            [0] => Epstein
+            [1] => Samuel
+            [2] => Mark Epstein
+            [3] => markepstein@duck.com
+            [4] => 4153051764
+            [5] => 01/11/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 690 Euclid Ave, Berkeley, 9/30/24 94708
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Prospect Sierra El Cerrito
+        )
+
+    [84] => Array
+        (
+            [0] => Quinlan
+            [1] => Rory
+            [2] => Bobby Quinlan
+            [3] => bobbyq204@gmail.com
+            [4] => 9168132459
+            [5] => 10/06/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 	4218 Detroit Ave
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94619
+            [14] => Redwood Heights Oakland
+        )
+
+    [85] => Array
+        (
+            [0] => Hunter
+            [1] => Nylen
+            [2] => Robert Hunter
+            [3] => printess44@gmail.com
+            [4] => 5103947741
+            [5] => 11/03/2015
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 	6106
+            [10] => 
+            [11] => 	Hiltion
+            [12] => 
+            [13] => 94605
+            [14] => OAK Oakland
+        )
+
+    [86] => Array
+        (
+            [0] => Posey
+            [1] => Mariana
+            [2] => Christina Davis
+            [3] => christina.nicole.d@gmail.com
+            [4] => 5106774247
+            [5] => 04/14/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 1125B 66th Ave, Oakland, 9/30/24 94621
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Redwood Heights Oakland
+        )
+
+    [87] => Array
+        (
+            [0] => Estenson
+            [1] => Dagny
+            [2] => Leo Estenson
+            [3] => erin@citlink.net
+            [4] => 9168373094
+            [5] => 11/07/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 3544 Robinson Dr
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94602
+            [14] => Redwood Heights Oakland
+        )
+
+    [88] => Array
+        (
+            [0] => Sadler
+            [1] => Henry
+            [2] => Sara Sadler
+            [3] => saramorton@gmail.com
+            [4] => 6197233062
+            [5] => 11/29/2017
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2708 Calhoun St, Alameda, 10/1/24 94501
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Frank Otis Elementary
+        )
+
+    [89] => Array
+        (
+            [0] => Suresh
+            [1] => Aadhya
+            [2] => Suresh Narayanan
+            [3] => suresh.an@gmail.com
+            [4] => 4155496695
+            [5] => 04/22/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2101 Shore Line Drive, Alameda, 10/1/24 94501
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Frank Otis Elementary
+        )
+
+    [90] => Array
+        (
+            [0] => Olsen
+            [1] => James
+            [2] => Brett Olsen
+            [3] => brett.olsen@gmail.com
+            [4] => 6082171868
+            [5] => 08/28/2018
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 2905 Madison St, Alameda, 10/1/24 94501
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Frank Otis Elementary
+        )
+
+    [91] => Array
+        (
+            [0] => Carnwath
+            [1] => Henry
+            [2] => John Carnwath
+            [3] => carnwath_john@yahoo.com
+            [4] => 4156964416
+            [5] => 01/09/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1223 Post St, Alameda, 10/1/24 94501
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Frank Otis Elementary
+        )
+
+    [92] => Array
+        (
+            [0] => Bates
+            [1] => Arlo
+            [2] => Melissa Bates
+            [3] => melissacorral8@gmail.com
+            [4] => 4085153684
+            [5] => 02/07/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 4744 Westwood Ct, Richmond, 10/1/24 94803
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Cragmont
+        )
+
+    [93] => Array
+        (
+            [0] => Donovan
+            [1] => Adams
+            [2] => Carla Adams
+            [3] => carla.b.adams@gmail.com
+            [4] => 6192524859
+            [5] => 05/08/2015
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1622 Union Street
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94501
+            [14] => LOVE
+        )
+
+    [94] => Array
+        (
+            [0] => Meehan
+            [1] => Matthew
+            [2] => Michael Meehan
+            [3] => meehan@stanfordalumni.org
+            [4] => 6507336453
+            [5] => 06/21/2016
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1038 Peralta avenue, Albany, 10/3/24 64706
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [95] => Array
+        (
+            [0] => Raghav
+            [1] => Jagalur
+            [2] => Manvi Goel
+            [3] => manviji@gmail.com
+            [4] => 7036227894
+            [5] => 09/12/2021
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 709 Wellesley Ave
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 94708
+            [14] => Albany Dojo
+        )
+
+    [96] => Array
+        (
+            [0] => Larsen
+            [1] => Quinn
+            [2] => Sam Larsen
+            [3] => larsen.samuel@gmail.com
+            [4] => 19522210343
+            [5] => 09/17/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 220 Stonewall Rd, Berkeley, 10/7/24 94705
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Escuela Bilingue International Berkeley
+        )
+
+    [97] => Array
+        (
+            [0] => Readhead
+            [1] => Keith
+            [2] => Heather Readhead
+            [3] => heatherreadhead@gmail.com
+            [4] => 6263542012
+            [5] => 05/12/2015
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 1184 Spruce St, Berkeley, 10/7/24 94707
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Escuela Bilingue International Berkeley
+        )
+
+    [98] => Array
+        (
+            [0] => Foster
+            [1] => Everett
+            [2] => Daniel Foster
+            [3] => caity.knowlton@gmail.com
+            [4] => 18016346673
+            [5] => 11/08/2019
+            [6] => 
+            [7] => 
+            [8] => Male
+            [9] => 727 san pablo ave #216, Albany, 10/8/24 94710
+            [10] => 
+            [11] => 
+            [12] => 
+            [13] => 
+            [14] => Albany Dojo
+        )
+
+    [99] => Array
+        (
+            [0] => Tolefree
+            [1] => Bailey
+            [2] => Brittany Richardson
+            [3] => richardsonbrittany97@icloud.com
+            [4] => 5104176810
+            [5] => 12/30/2019
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 10135 pippin st
+            [10] => 
+            [11] => Oakland
+            [12] => California
+            [13] => 94603
+            [14] => OAK Oakland
+        )
+
+    [100] => Array
+        (
+            [0] => Harris
+            [1] => Aaliyah
+            [2] => Ines Harris
+            [3] => aaliyahharris1505@gmail.com
+            [4] => 4157121558
+            [5] => 05/15/2018
+            [6] => 
+            [7] => 
+            [8] => Female
+            [9] => 2101 Shoreline Drive
+            [10] => 
+            [11] => Alameda
+            [12] => CA
+            [13] => 94501
+            [14] => Francophone Oakland
+        )
+
+)
+
